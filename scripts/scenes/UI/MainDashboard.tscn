@@ -1,0 +1,87 @@
+[gd_scene load_steps=2 format=3 uid="uid://c8dashboard_hud_01"]
+
+[ext_resource type="Script" path="res://scripts/UI/MainDashboard.gd" id="1_dashboard"]
+
+[node name="MainDashboard" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_dashboard")
+
+[node name="Header" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 30.0
+offset_top = 20.0
+offset_right = -30.0
+offset_bottom = 70.0
+grow_horizontal = 2
+theme_override_constants/separation = 40
+
+[node name="AkaLabel" type="Label" parent="Header"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "AKA: MC PRINCIPIANTE"
+
+[node name="CoinsLabel" type="Label" parent="Header"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "🪙 100"
+
+[node name="RepLabel" type="Label" parent="Header"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "🔥 REP: 0"
+
+[node name="CenterStage" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CharacterSprite" type="Sprite2D" parent="CenterStage"]
+
+[node name="Navigation" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -150.0
+offset_top = -220.0
+offset_right = 150.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 15
+
+[node name="Battle1v1Button" type="Button" parent="Navigation"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "BATALLA 1v1"
+
+[node name="Battle4x4Button" type="Button" parent="Navigation"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "MODO 4x4 TEMÁTICO"
+
+[node name="ClosetButton" type="Button" parent="Navigation"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "ARMARIO / PERSONALIZACIÓN"

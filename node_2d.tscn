@@ -1,0 +1,145 @@
+[gd_scene format=3 uid="uid://3ovh1rfn8yy6"]
+
+[ext_resource type="Script" uid="uid://b4jr6yck8cwby" path="res://scripts/BattleManager.gd" id="1_1x1d4a"]
+[ext_resource type="Texture2D" uid="uid://cnofxort5hjtd" path="res://images/battle_stage.jpg" id="2_0e48y"]
+[ext_resource type="Texture2D" uid="uid://cjw42thg3yurv" path="res://images/player_sd.png" id="2_0hol4"]
+[ext_resource type="Texture2D" uid="uid://bph15dshq8rmq" path="res://images/rival_sd.png" id="4_q6r6c"]
+
+[sub_resource type="Animation" id="Animation_wtcfe"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_0e48y"]
+resource_name = "idle"
+length = 0.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1, 1.08)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_epypp"]
+_data = {
+&"RESET": SubResource("Animation_wtcfe"),
+&"idle": SubResource("Animation_0e48y")
+}
+
+[node name="Node2D" type="Node2D" unique_id=595496022]
+script = ExtResource("1_1x1d4a")
+
+[node name="Stage" type="Node2D" parent="." unique_id=259364454]
+
+[node name="Background" type="Sprite2D" parent="Stage" unique_id=1744239497]
+position = Vector2(576, 324)
+
+[node name="Player" type="Node2D" parent="Stage" unique_id=397859845]
+position = Vector2(300, 450)
+
+[node name="Sprite2D" type="Sprite2D" parent="Stage/Player" unique_id=1104733729]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Stage/Player/Sprite2D" unique_id=347178235]
+libraries/ = SubResource("AnimationLibrary_epypp")
+autoplay = &"idle"
+
+[node name="PlayerSd" type="Sprite2D" parent="Stage/Player" unique_id=848513388]
+position = Vector2(89.000015, 138)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("2_0hol4")
+
+[node name="Rival" type="Node2D" parent="Stage" unique_id=222828767]
+position = Vector2(852, 450)
+
+[node name="Sprite2D" type="Sprite2D" parent="Stage/Rival" unique_id=156169996]
+flip_h = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Stage/Rival/Sprite2D" unique_id=487258450]
+
+[node name="BattleStage" type="Sprite2D" parent="Stage" unique_id=732988429]
+z_index = -1
+texture_filter = 1
+position = Vector2(576, 324)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("2_0e48y")
+
+[node name="RivalSd" type="Sprite2D" parent="Stage" unique_id=401354346]
+position = Vector2(760, 589)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("4_q6r6c")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1193740499]
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=250293667]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="PlayerName" type="Label" parent="CanvasLayer/Control" unique_id=2006239235]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 20.0
+offset_right = 127.0
+offset_bottom = 44.0
+text = "MC PLAYER"
+
+[node name="PlayerHP" type="ProgressBar" parent="CanvasLayer/Control" unique_id=527402588]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 48.0
+offset_right = 420.0
+offset_bottom = 76.0
+show_percentage = false
+
+[node name="CenterBox" type="VBoxContainer" parent="CanvasLayer/Control" unique_id=1295938525]
+layout_mode = 0
+offset_left = 436.0
+offset_top = 18.0
+offset_right = 716.0
+offset_bottom = 78.0
+
+[node name="TurnLabel" type="Label" parent="CanvasLayer/Control/CenterBox" unique_id=1799164230]
+layout_mode = 2
+text = "TURNO: PLAYER"
+horizontal_alignment = 1
+
+[node name="WordLabel" type="Label" parent="CanvasLayer/Control/CenterBox" unique_id=841245765]
+layout_mode = 2
+text = "PALABRA: CÓDIGO"
+horizontal_alignment = 1
+
+[node name="RivalHP" type="ProgressBar" parent="CanvasLayer/Control" unique_id=1131444445]
+layout_mode = 0
+offset_left = 732.0
+offset_top = 48.0
+offset_right = 1112.0
+offset_bottom = 76.0
+fill_mode = 1
+show_percentage = false
+
+[node name="RivalName" type="Label" parent="CanvasLayer/Control" unique_id=1040912900]
+layout_mode = 0
+offset_left = 732.0
+offset_top = 20.0
+offset_right = 1112.0
+offset_bottom = 44.0
+text = "RIVAL MC"
+horizontal_alignment = 2

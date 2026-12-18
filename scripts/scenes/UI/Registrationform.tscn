@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://dar718li7ohor"]
+
+[ext_resource type="Script" uid="uid://do0i7suwsua5v" path="res://scripts/UI/RegistrationForm.gd" id="1_reg_script"]
+
+[node name="RegistrationForm" type="Control" unique_id=320299156]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_reg_script")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1552575062]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -175.0
+offset_top = -150.0
+offset_right = 175.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=951067462]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "INSCRIPCIÓN DE MC"
+horizontal_alignment = 1
+
+[node name="AkaInput" type="LineEdit" parent="VBoxContainer" unique_id=1034813374]
+custom_minimum_size = Vector2(0, 45)
+layout_mode = 2
+placeholder_text = "Ingresa tu AKA (Nombre de Rapero)"
+alignment = 1
+
+[node name="AvatarPreview" type="TextureRect" parent="VBoxContainer" unique_id=368231966]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ConfirmButton" type="Button" parent="VBoxContainer" unique_id=443396599]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "¡REGISTRAR Y ENTRAR!"

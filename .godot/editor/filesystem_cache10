@@ -1,0 +1,17 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1797631881
+default_bus_layout.tres::AudioBusLayout::-1::1790655577::0::1::::<><><>0<>0<><>::
+node_2d.tscn::PackedScene::1995477859941827559::1796355236::0::1::::<><><>0<>0<><>::uid://b4jr6yck8cwby::::res://scripts/BattleManager.gd<>uid://cnofxort5hjtd::::res://images/battle_stage.jpg<>uid://cjw42thg3yurv::::res://images/player_sd.png<>uid://bph15dshq8rmq::::res://images/rival_sd.png
+::res://images/::1796343814
+battle_stage.jpg::CompressedTexture2D::5714543043953331301::1796340551::1796341813::1::::<><><>0<>0<>0836c2ee2b25dd766ad76fdbd9e5ed1f<>res://.godot/imported/battle_stage.jpg-3bd8277aa19f5897695fb7c644f30fd4.ctex::
+player_sd.png::CompressedTexture2D::5451767289011748903::1796343760::1796343814::1::::<><><>0<>0<>a5b0778ba140df348af5079287a1326c<>res://.godot/imported/player_sd.png-466414c60279cff36f6300a7735e0132.ctex::
+rival_sd.png::CompressedTexture2D::3455336383888356564::1796343769::1796343814::1::::<><><>0<>0<>49b98ae192d79b8992d79094d3d4a33e<>res://.godot/imported/rival_sd.png-ca091ed86510ce22b3ce2bb285abf1b7.ctex::
+::res://scripts/::1796355136
+BattleManager.gd::GDScript::4441565361619229554::1796355136::0::1::::BattleManager<>Node2D<><>0<>0<><>::
+::res://scripts/scenes/::1790714726
+::res://scripts/scenes/UI/::1796355135
+MainDashboard.tscn::PackedScene::-1::1790713951::0::1::::<><><>0<>0<><>::res://scripts/UI/MainDashboard.gd
+Registrationform.tscn::PackedScene::7196347597978581817::1796355135::0::1::::<><><>0<>0<><>::uid://do0i7suwsua5v::::res://scripts/UI/RegistrationForm.gd
+::res://scripts/UI/::1790719703
+MainDashboard.gd::GDScript::5763670572990281697::1790719702::0::1::::MainDashboard<>Control<><>0<>0<><>::
+RegistrationForm.gd::GDScript::8194059164551150737::1790719703::0::1::::RegistrationForm<>Control<><>0<>0<><>::
